@@ -3,7 +3,7 @@ import tkinter as tk
 import threading
 
 # 🔑 Configure Gemini API
-genai.configure(api_key="AIzaSyCUjT_46oDWzeHSGfH9X1gkDIJ1_2Rguc8")   # <-- put your valid API key
+genai.configure(api_key=" ")   # <-- put your valid API key
 model = genai.GenerativeModel("gemini-1.5-flash")
 
 class ChatApp:
